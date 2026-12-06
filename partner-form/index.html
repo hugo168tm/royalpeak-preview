@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<!-- preview-build: partner-form-20261206 -->
+<title>御峯網站修改需求表</title>
+<style>
+:root{--ink:#12181f;--muted:#5a6672;--line:#d8dee6;--accent:#0b6bcb;--bg:#f5f7fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang HK","Noto Sans TC","Segoe UI",sans-serif;font-size:19px;line-height:1.65;padding:20px 16px 60px}
+.wrap{max-width:760px;margin:0 auto}
+h1{font-size:1.7em;margin:0 0 6px}
+.sub{color:var(--muted);font-size:.95em;margin:0 0 22px}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 18px}
+.step h2{font-size:1.15em;margin:0 0 10px}
+button{display:block;width:100%;font:inherit;font-size:1.15em;font-weight:700;cursor:pointer;border-radius:14px;padding:20px 16px;border:0;background:var(--accent);color:#fff;margin:0 0 12px;min-height:64px;-webkit-tap-highlight-color:transparent}
+button:active{transform:scale(.98)}
+button.ghost{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+.status{min-height:1.6em;font-size:.95em;color:#12855a;font-weight:700}
+textarea{width:100%;min-height:300px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:16px;line-height:1.5;padding:14px;border:1px solid var(--line);border-radius:12px;background:#fbfcfd;color:var(--ink)}
+textarea.tall{min-height:420px}
+.tip{color:var(--muted);font-size:.9em}
+ol,ul{padding-left:1.3em;margin:.4em 0}
+li{margin:.35em 0}
+code{background:#eef2f7;padding:2px 6px;border-radius:6px;font-size:.92em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>御峯網站修改需求表</h1>
+<p class="sub">睇完 royalpeakairporttaxi.com 之後，一撳複製下面範本 → 填入 → 貼返 Discord 御峯論壇 @Hermes V2。</p>
+
+<div class="step">
+<h2>① 一撳複製空白範本</h2>
+<button id="btnMain" data-copy="mainText" data-status="stMain" type="button">📋 一撳複製（下載／貼上就得）</button>
+<p class="status" id="stMain" aria-live="polite"></p>
+<textarea id="mainText" readonly spellcheck="false">【御峯網站修改需求】
+填寫人：
+日期：
+① 頁面網址（由 https:// 開始，要完整）：
+② 位置（邊一節／邊個位，最好附截圖）：
+③ 類型（揀一個）：文字 / 圖片 / 錯字錯資料 / 網站錯誤(bug) / 意見
+④ 現時內容（原文照抄；或寫「見截圖」）：
+⑤ 想改成（新文字請直接寫成品；圖片寫檔案名＋想表達咩）：
+⑥ 優先級：🔴 即日 / 🟡 一週內 / ⚪ 有空先
+⑦ 備註／意見（可以留空）：</textarea>
+</div>
+
+<div class="step">
+<h2>② 唔知點填？抄呢個已填例子</h2>
+<button id="btnEx" class="ghost" data-copy="exText" data-status="stEx" type="button">📋 一撳複製（例子）</button>
+<p class="status" id="stEx" aria-live="polite"></p>
+<textarea id="exText" readonly spellcheck="false">【御峯網站修改需求】
+填寫人：陳先生
+日期：2026-12-06
+① 頁面網址：https://royalpeakairporttaxi.com/
+② 位置：首頁第一屏大圖下面嗰行細字（見截圖 IMG_2041）
+③ 類型：文字
+④ 現時內容：專業機場接送 24 小時服務
+⑤ 想改成：24 小時機場接送・全港最快 45 分鐘到市區
+⑥ 優先級：🟡 一週內
+⑦ 備註／意見：首頁載入有啲慢，手機要等三四秒</textarea>
+</div>
+
+<div class="step">
+<h2>③ 網址唔想手打？一撳複製全站網址清單</h2>
+<button id="btnUrls" class="ghost" data-copy="urlText" data-status="stUrls" type="button">🔗 一撳複製全部頁面網址</button>
+<p class="status" id="stUrls" aria-live="polite"></p>
+<textarea id="urlText" class="tall" readonly spellcheck="false">https://royalpeakairporttaxi.com/
+https://royalpeakairporttaxi.com/services/
+https://royalpeakairporttaxi.com/services/airport-taxi-fare/
+https://royalpeakairporttaxi.com/services/airport-transfer/
+https://royalpeakairporttaxi.com/services/airport-taxi-stand/
+https://royalpeakairporttaxi.com/services/cross-harbour-airport-taxi/
+https://royalpeakairporttaxi.com/services/luggage-airport-taxi/
+https://royalpeakairporttaxi.com/services/wheelchair-airport-taxi/
+https://royalpeakairporttaxi.com/routes/
+https://royalpeakairporttaxi.com/routes/aberdeen-airport-taxi/
+https://royalpeakairporttaxi.com/routes/causeway-bay-airport-taxi/
+https://royalpeakairporttaxi.com/routes/central-airport-taxi/
+https://royalpeakairporttaxi.com/routes/chai-wan-airport-taxi/
+https://royalpeakairporttaxi.com/routes/cheung-sha-wan-airport-taxi/
+https://royalpeakairporttaxi.com/routes/fanling-airport-taxi/
+https://royalpeakairporttaxi.com/routes/hung-hom-airport-taxi/
+https://royalpeakairporttaxi.com/routes/kwai-chung-airport-taxi/
+https://royalpeakairporttaxi.com/routes/kwun-tong-airport-taxi/
+https://royalpeakairporttaxi.com/routes/lam-tin-airport-taxi/
+https://royalpeakairporttaxi.com/routes/lohas-park-airport-taxi/
+https://royalpeakairporttaxi.com/routes/ma-on-shan-airport-taxi/
+https://royalpeakairporttaxi.com/routes/mong-kok-airport-taxi/
+https://royalpeakairporttaxi.com/routes/north-point-airport-taxi/
+https://royalpeakairporttaxi.com/routes/sai-kung-airport-taxi/
+https://royalpeakairporttaxi.com/routes/sha-tin-airport-taxi/
+https://royalpeakairporttaxi.com/routes/sham-tseng-airport-taxi/
+https://royalpeakairporttaxi.com/routes/shau-kei-wan-airport-taxi/
+https://royalpeakairporttaxi.com/routes/sheung-shui-airport-taxi/
+https://royalpeakairporttaxi.com/routes/tai-po-airport-taxi/
+https://royalpeakairporttaxi.com/routes/tai-wai-airport-taxi/
+https://royalpeakairporttaxi.com/routes/tin-shui-wai-airport-taxi/
+https://royalpeakairporttaxi.com/routes/to-kwa-wan-airport-taxi/
+https://royalpeakairporttaxi.com/routes/tseung-kwan-o-airport-taxi/
+https://royalpeakairporttaxi.com/routes/tsim-sha-tsui-airport-taxi/
+https://royalpeakairporttaxi.com/routes/tsing-yi-airport-taxi/
+https://royalpeakairporttaxi.com/routes/tsuen-wan-airport-taxi/
+https://royalpeakairporttaxi.com/routes/tsz-wan-shan-airport-taxi/
+https://royalpeakairporttaxi.com/routes/tuen-mun-airport-taxi/
+https://royalpeakairporttaxi.com/routes/tung-chung-airport-taxi/
+https://royalpeakairporttaxi.com/routes/wan-chai-airport-taxi/
+https://royalpeakairporttaxi.com/routes/wong-tai-sin-airport-taxi/
+https://royalpeakairporttaxi.com/routes/yau-tong-airport-taxi/
+https://royalpeakairporttaxi.com/routes/yuen-long-airport-taxi/
+https://royalpeakairporttaxi.com/compare/airport-taxi-providers/
+https://royalpeakairporttaxi.com/lp/instant-airport-taxi/</textarea>
+<p class="tip">喺清單揀返正確嗰一條，貼落 ① 位。唔好自己打，打錯一條就改錯頁。</p>
+</div>
+
+<div class="step">
+<h2>④ 填寫規矩（快改唔會改錯）</h2>
+<ol>
+<li><b>一項一段</b>：同一段唔好講三個唔同位置嘅改動。</li>
+<li><b>文字</b>：直接寫最終成品連標點，唔好寫「改得吸引啲」。</li>
+<li><b>圖片</b>：講明係「換走」定「新加」，提供原圖（WhatsApp 會壓縮到走樣）。</li>
+<li><b>錯字／錯資料</b>：連正確資料一齊寫（正確電話、正確價錢）。</li>
+<li><b>bug</b>：寫明裝置（iPhone／Android／電腦）、瀏覽器、點樣重現（撳邊個掣）、見到咩畫面，最好有截圖。</li>
+<li><b>意見</b>：唔一定要改嘅照寫落 ⑦，我會回覆「會做／唔做／點解」。</li>
+<li>唔肯定嘅欄位寫「待確認」，唔好估。</li>
+<li>唔好自己入網站後台改、唔好直接改 live；所有改動經 Hermes V2 出。</li>
+</ol>
+</div>
+
+<p class="tip">頁面唔會公開索引（noindex）。有問題喺 Discord 御峯論壇問。</p>
+</div>
+
+<script>
+function legacyCopy(text){
+  var t = document.createElement('textarea');
+  t.value = text;
+  t.setAttribute('readonly','');
+  t.style.position = 'fixed';
+  t.style.top = '0';
+  t.style.left = '0';
+  t.style.opacity = '0';
+  document.body.appendChild(t);
+  t.focus();
+  t.select();
+  t.setSelectionRange(0, text.length);
+  var ok = false;
+  try { ok = document.execCommand('copy'); } catch(e) { ok = false; }
+  document.body.removeChild(t);
+  return ok;
+}
+
+function copyText(text, st){
+  function ok(){ st.style.color = '#12855a'; st.textContent = '✅ 已複製，貼上就得'; }
+  function fail(){ st.style.color = '#b3261e'; st.textContent = '⚠️ 複製唔到：請長按上面文字框，全選再按複製'; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(ok, function(){ legacyCopy(text) ? ok() : fail(); });
+  } else {
+    legacyCopy(text) ? ok() : fail();
+  }
+}
+
+var btns = document.querySelectorAll('button[data-copy]');
+for (var i = 0; i < btns.length; i++) {
+  btns[i].addEventListener('click', function(){
+    var src = document.getElementById(this.getAttribute('data-copy'));
+    var st  = document.getElementById(this.getAttribute('data-status'));
+    copyText(src.value.trim(), st);
+  });
+}
+</script>
+</body>
+</html>
